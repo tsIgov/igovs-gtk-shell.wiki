@@ -1,3 +1,3 @@
 - [[Test]]
-- sidebar 2
+- [[Home]]
 - sidebar 3
