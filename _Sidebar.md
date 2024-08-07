@@ -1,3 +1,0 @@
-- [[Test]]
-- [[Home]]
-- sidebar 3
